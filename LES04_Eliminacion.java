@@ -1,5 +1,6 @@
 package semana07;
 
+
 import java.util.Arrays;
 import java.util.LinkedList;
 
@@ -18,6 +19,7 @@ public class LES04_Eliminacion {
 
         LinkedList<Integer> lista = new LinkedList<>(
                 Arrays.asList(10, 20, 30, 40, 50, 60, 70, 80, 90, 100)
+
         );
 
         // 1. Eliminar el elemento 50
@@ -40,6 +42,7 @@ public class LES04_Eliminacion {
         } else {
             System.out.println("No encontrado");
         }
+
 
     }
 }

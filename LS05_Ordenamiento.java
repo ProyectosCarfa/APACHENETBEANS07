@@ -8,9 +8,11 @@ public class LS05_Ordenamiento {
 
     public static void main(String[] args) {
 
+
         Laptop l1 = new Laptop("LENOVO", "XZ522", 8);
         Laptop l2 = new Laptop("ACER", "T9000", 32);
         Laptop l3 = new Laptop("HP", "AV200", 3);
+
 
         LinkedList<Laptop> lista = new LinkedList<>(Arrays.asList(l1, l2, l3));
 

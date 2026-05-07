@@ -1,5 +1,6 @@
 package semana07;
 
+
 public class Laptop {
     public Laptop(String marca, String modelo, int ram) {
         this.marca = marca;
